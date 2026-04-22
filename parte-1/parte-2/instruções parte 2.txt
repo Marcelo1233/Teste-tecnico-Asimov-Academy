@@ -1,4 +1,35 @@
-Parte 2: Criar uma seção de landing page do zero
-Link para o reposotorio: https://github.com/Marcelo1233/Teste-tecnico-Python-IA-Hero.git
-link para a landing page: https://teste-tecnico-python-ia-hero.vercel.app/
-hospedagem: Vercel
+Parte 2: Criação de seção de landing page
+
+Repositório:
+https://github.com/Marcelo1233/Teste-tecnico-Python-IA-Hero.git
+
+Landing page:
+https://teste-tecnico-python-ia-hero.vercel.app/
+
+Hospedagem:
+Vercel
+
+Perguntas do teste
+Quais ferramentas de IA você utilizou?
+
+Utilizei o Trae como assistente para acelerar o desenvolvimento: https://www.trae.ai/
+
+Também utilizei o Stitch para auxiliar na criação e estruturação do layout: https://stitch.withgoogle.com/
+
+Em quais etapas a IA ajudou mais?
+
+A IA foi utilizada principalmente para acelerar o desenvolvimento, reduzindo o tempo operacional (como escrita de código e estrutura inicial).
+
+Mesmo possuindo conhecimento técnico para executar o projeto sem o uso de IA, ela foi essencial para otimizar o tempo e garantir a entrega dentro do prazo, permitindo focar mais em decisões de design, usabilidade e refinamento.
+
+O que você ajustou manualmente e por quê?
+
+Realizei ajustes manuais em diversos pontos para garantir maior qualidade no resultado final.
+
+A IA foi utilizada como uma ferramenta de apoio, mas as decisões principais de layout, hierarquia visual e refinamento foram guiadas por mim.
+Em vez de utilizar prompts genéricos, direcionei a IA de forma estratégica, tratando-a como uma assistente para execução, e não como responsável pelas decisões do projeto.
+
+
+Observação
+
+O foco da implementação foi criar uma hero section com estética moderna e foco em conversão, aplicando conceitos como hierarquia visual, microinterações e clareza na proposta de valor.
