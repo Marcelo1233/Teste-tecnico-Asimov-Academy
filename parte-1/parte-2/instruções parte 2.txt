@@ -1,0 +1,4 @@
+Parte 2: Criar uma seção de landing page do zero
+Link para o reposotorio: https://github.com/Marcelo1233/Teste-tecnico-Python-IA-Hero.git
+link para a landing page: https://teste-tecnico-python-ia-hero.vercel.app/
+hospedagem: Vercel

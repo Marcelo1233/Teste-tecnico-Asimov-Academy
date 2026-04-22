@@ -1,0 +1,29 @@
+Parte 1: Figma para código
+
+Repositório:
+https://github.com/Marcelo1233/Teste-Tecnico-Positivus.git
+
+Landing page:
+https://teste-tecnico-positivus.vercel.app/
+
+Hospedagem:
+Vercel
+
+Perguntas do teste
+Quais ferramentas de IA você utilizou?
+
+Utilizei o Trae como assistente para auxiliar no desenvolvimento e acelerar a implementação.
+
+Em quais etapas a IA ajudou mais?
+
+A IA foi utilizada principalmente para acelerar o desenvolvimento, auxiliando na geração de código e estrutura inicial, o que permitiu maior agilidade na entrega.
+
+O que você ajustou manualmente e por quê?
+
+Realizei ajustes manuais para garantir fidelidade máxima ao layout do Figma, corrigindo detalhes visuais como espaçamentos, tipografia e alinhamentos.
+
+Esses ajustes foram necessários para assegurar que o resultado final estivesse o mais próximo possível do design original, mantendo consistência visual e qualidade de interface.
+
+Observação
+
+O foco desta etapa foi garantir a conversão fiel do design para código, respeitando proporções, hierarquia visual e responsividade.
